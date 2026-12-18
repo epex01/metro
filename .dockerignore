@@ -1,0 +1,12 @@
+.git
+.gitignore
+.gitattributes
+node_modules
+tests
+error_log
+ziVciXkr
+otradeoctV5DB.sql
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
